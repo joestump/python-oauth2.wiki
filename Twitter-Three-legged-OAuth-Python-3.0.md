@@ -4,8 +4,8 @@ Below is an example of how one would go through a three-legged OAuth flow to gai
 import urllib.parse
 import oauth2 as oauth
 
-consumer_key = 'RzZicQ680AGrngLecnsw8pX1S'
-consumer_secret = 'YGtf4Kt5HNu2wROmmmRca5vhdn1gz3tAx55UJx7DcEmU4cyOUs'
+consumer_key = 'my_key_from_twitter'
+consumer_secret = 'my_secret_from_twitter'
 
 request_token_url = 'https://api.twitter.com/oauth/request_token'
 access_token_url = 'https://api.twitter.com/oauth/access_token'
